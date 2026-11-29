@@ -8,7 +8,7 @@ export default function App() {
     { id: 1, origen: 'Vereda La Cristalina', destino: 'Cabecera Municipal', conductor: 'Carlos Pérez', precio: 12000, asientos: 3, latencia: '12ms (En línea)' },
     { id: 2, origen: 'San José de la Montaña', destino: 'Terminal Central', conductor: 'Ana Gómez', precio: 15000, asientos: 2, latencia: '45ms (Estable)' }
   ]);
-
+// Módulo de gestión de viajes rurales - MI AVENTÓN
   // Estados del Formulario de Publicación
   const [origen, setOrigen] = useState('');
   const [destino, setDestino] = useState('');
